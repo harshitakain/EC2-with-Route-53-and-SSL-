@@ -44,13 +44,12 @@ sudo vi index.html
 - Register your own domain name.
 - Go to Route 53 on AWS, Click on Hosted Zones.
 ## Route 53 Hosted Zone
-![Route 53 Hosted Zone](cloudimages/route53hostedzone.png)
 - You will get four NS name server.
 ## NS Name Servers
-  ![NS Name servers](cloudimages/nsserver.png)
 - Then update these name server in your domain.
 ## Domain Name adding Name server
-![Nameservereditedondomain](cloudimages/registereddomain.png)
+<img width="1915" height="819" alt="image" src="https://github.com/user-attachments/assets/6d3adc6c-af63-43a9-9d03-efb8962d474e" />
+
 - Create **A record**
 - Set your domain, Enter your allotted Public IP and then Map it.
 ## Website before SSL certfication (Showing Not Secure)
