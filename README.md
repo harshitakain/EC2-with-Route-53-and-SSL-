@@ -53,7 +53,7 @@ sudo vi index.html
 - Create **A record**
 - Set your domain, Enter your allotted Public IP and then Map it.
 ## Website before SSL certfication (Showing Not Secure)
-![Webiste before SSL certification](cloudimages/websitebeforesslcertification.png)
+<img width="1919" height="1079" alt="image" src="https://github.com/user-attachments/assets/30bbfa99-86d0-4a11-93c2-17952a16f3b3" />
 
 ### 6. Enable SSL (HTTPS) using Certbot  
 ```bash
@@ -67,4 +67,5 @@ sudo certbot --apache
   Check in browser → `https://yourpublicip`
 
 ## Website after SSL certfication using https (Showing Connection is Secure)
-![Webiste ater SSL certification](cloudimages/securedsite.png)
+<img width="1919" height="943" alt="image" src="https://github.com/user-attachments/assets/03974afc-20c5-4be1-a3e6-093be9706c8d" />
+
